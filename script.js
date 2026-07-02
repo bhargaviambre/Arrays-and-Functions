@@ -1,26 +1,26 @@
 let array=[4,8,2,11,6,7,10]
 
 function findmax(arr){
-   let max=arr[0];
+   let max = arr[0];
    for(let i = 1; i < arr.length; i++){
-      if(arr[1]>max){
-         max=arr[1];
+      if(arr[i] > max){
+         maxv= arr[i];
       }
    }
    return max;
 }
 
 //function to calculate sum
-function findsum(arr){
+let findsum = function(arr){
    let sum = 0;
    for(let i = 0; i < arr.length; i++){
-      sum = sum + arr[1];
+      sum = sum + arr[i];
    }
    return sum;
-}
+};
 
 //function to count odd numbers
-function countodd(arr){
+let countodd = (arr) => {
    let count = 0;
    for(let i = 0; i < arr.length; i++){
       if(arr[i] % 2 != 0){
@@ -28,7 +28,7 @@ function countodd(arr){
       }
    }
    return count;
-}
+};
 
 console.log("Array = [" + array + "]");
 console.log("Maximum number = " + findmax(array));
